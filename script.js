@@ -222,10 +222,12 @@ function renderSummary() {
   if (stickyBar) {
     if (totalQty > 0) {
       stickyBar.hidden = false;
+      document.body.classList.add("has-sticky-bar");
       stickyCount.textContent = `${totalQty} ${totalQty === 1 ? "item no orçamento" : "itens no orçamento"}`;
       stickyTotal.textContent = formatBRL(grandTotal);
     } else {
       stickyBar.hidden = true;
+      document.body.classList.remove("has-sticky-bar");
     }
   }
 }
