@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1710"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="10" y1="12" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0B3"/>
+      <stop offset="45%" stop-color="#E5B63A"/>
+      <stop offset="100%" stop-color="#A67410"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7DF8B"/>
+      <stop offset="50%" stop-color="#C4911E"/>
+      <stop offset="100%" stop-color="#6B4C0A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Obsidian Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2.8"/>
+
+  <!-- Subtle Glow Behind Crown -->
+  <ellipse cx="32" cy="34" rx="20" ry="13" fill="#D4A028" opacity="0.18"/>
+
+  <!-- Bold Metallic Gold Crown -->
+  <path
+    d="M12.5 41.5L9.5 21.5L22.5 30L32 15.5L41.5 30L54.5 21.5L51.5 41.5H12.5Z"
+    fill="url(#goldGrad)"
+    stroke="#FFF2B8"
+    stroke-width="1.3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Crown Base Band -->
+  <rect x="12.5" y="44.5" width="39" height="6" rx="3" fill="url(#goldGrad)" stroke="#FFF2B8" stroke-width="0.9"/>
+
+  <!-- Crown Tip Pearls -->
+  <circle cx="9.5" cy="19.5" r="3" fill="#FFF0B3"/>
+  <circle cx="32" cy="13.5" r="3.4" fill="#FFF0B3"/>
+  <circle cx="54.5" cy="19.5" r="3" fill="#FFF0B3"/>
+
+  <!-- Small Center Sparkle -->
+  <path d="M32 25L33.4 28.6L37 30L33.4 31.4L32 35L30.6 31.4L27 30L30.6 28.6L32 25Z" fill="#0B0904" opacity="0.35"/>
+</svg>

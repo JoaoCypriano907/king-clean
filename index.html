@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KING CLEAN — Higienização Profissional de sofás, cadeiras, colchões, bancos automotivos, poltronas e camas. Excelência em cada detalhe. Solicite seu orçamento online!" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <title>KING CLEAN | Higienização Profissional &amp; Orçamento Online</title>
+  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/logo-king-clean.jpg" />
+
+  <!-- Google Fonts: Playfair Display (editorial serif), Plus Jakarta Sans (clean UI sans), Great Vibes (logo script tagline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ======================== HEADER / NAVBAR ======================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="KING CLEAN - Início">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="crownGold" x1="2" y1="2" x2="38" y2="29" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F7DF8B"/>
+                <stop offset="0.5" stop-color="#D4A028"/>
+                <stop offset="1" stop-color="#A87914"/>
+              </linearGradient>
+              <linearGradient id="crownSheenGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#FFF9DC" stop-opacity="0"/>
+                <stop offset="45%" stop-color="#FFF9DC" stop-opacity="0.72"/>
+                <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+                <stop offset="100%" stop-color="#FFF9DC" stop-opacity="0"/>
+              </linearGradient>
+              <clipPath id="crownClip">
+                <path d="M4 24L2 8L12 15L20 3L28 15L38 8L36 24H4Z"/>
+                <rect x="4" y="26" width="32" height="3.5" rx="1.75"/>
+              </clipPath>
+            </defs>
+            <path d="M4 24L2 8L12 15L20 3L28 15L38 8L36 24H4Z" fill="url(#crownGold)" stroke="#F7DF8B" stroke-width="1.2" stroke-linejoin="round"/>
+            <rect x="4" y="26" width="32" height="3.5" rx="1.75" fill="url(#crownGold)"/>
+            <g clip-path="url(#crownClip)">
+              <g transform="skewX(-22)">
+                <rect class="crown-sheen" x="-16" y="0" width="14" height="32" fill="url(#crownSheenGrad)"/>
+              </g>
+            </g>
+            <circle class="crown-pearl crown-pearl-1" cx="2" cy="7" r="2" fill="#F7DF8B"/>
+            <circle class="crown-pearl crown-pearl-2" cx="20" cy="2.5" r="2.2" fill="#F7DF8B"/>
+            <circle class="crown-pearl crown-pearl-3" cx="38" cy="7" r="2" fill="#F7DF8B"/>
+            <path class="crown-sparkle crown-sparkle-1" d="M20 -1.8L20.7 1.3L23.8 2L20.7 2.7L20 5.8L19.3 2.7L16.2 2L19.3 1.3L20 -1.8Z" fill="#FFF8D6"/>
+            <path class="crown-sparkle crown-sparkle-2" d="M35 2L35.45 4.15L37.6 4.6L35.45 5.05L35 7.2L34.55 5.05L32.4 4.6L34.55 4.15L35 2Z" fill="#FFF2B8"/>
+          </svg>
+          <span class="crown-sparks" aria-hidden="true">
+            <span class="crown-spark s1"></span>
+            <span class="crown-spark s2 crown-spark--streak"></span>
+            <span class="crown-spark s3"></span>
+            <span class="crown-spark s4 crown-spark--streak"></span>
+            <span class="crown-spark s5"></span>
+            <span class="crown-spark s6 crown-spark--streak"></span>
+            <span class="crown-spark s7"></span>
+            <span class="crown-spark s8 crown-spark--streak"></span>
+            <span class="crown-spark s9"></span>
+            <span class="crown-spark s10"></span>
+          </span>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-name"><span class="king">KING</span> <span class="clean">CLEAN</span></span>
+          <span class="brand-sub">HIGIENIZAÇÃO PROFISSIONAL</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#sobre" class="nav-link">Sobre Nós</a>
+        <a href="#orcamento" class="nav-link">Orçamentos</a>
+        <a href="#trabalhos" class="nav-link">Trabalhos</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#orcamento" class="btn btn-gold btn-sm">Solicitar Orçamento</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="container mobile-nav-inner">
+        <a href="#inicio" class="mobile-link">Início</a>
+        <a href="#servicos" class="mobile-link">Serviços</a>
+        <a href="#sobre" class="mobile-link">Sobre Nós</a>
+        <a href="#orcamento" class="mobile-link">Orçamentos</a>
+        <a href="#trabalhos" class="mobile-link">Trabalhos</a>
+        <a href="#orcamento" class="btn btn-gold btn-block">Fazer Orçamento Agora</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== HERO SECTION ======================== -->
+    <section class="hero" id="inicio">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-sofa.jpg" alt="Higienização profissional de sofá escuro de alto padrão" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span>
+          Higienização Profissional de Estofados
+        </p>
+        <h1 class="hero-title">
+          Excelência &amp; Proteção<br />
+          para seus <span class="gold-text">Estofados</span>
+        </h1>
+        <p class="hero-subtitle">
+          Limpeza profunda de sofás, cadeiras, colchões, bancos de automóveis, poltronas e camas.
+          Eliminamos ácaros, manchas e odores com secagem rápida e acabamento impecável.
+        </p>
+        <div class="hero-ctas">
+          <a href="#orcamento" class="btn btn-gold">
+            Calcular Orçamento
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#servicos" class="btn btn-ghost">Conhecer Serviços</a>
+        </div>
+
+        <ul class="hero-trust" aria-label="Diferenciais de atendimento">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            Produtos seguros para pets e crianças
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Secagem acelerada
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Atendimento em domicílio
+          </li>
+        </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SERVICES GRID (OVERLAPPING HERO) ======================== -->
+    <section class="services-section" id="servicos" aria-labelledby="servicosTitle">
+      <div class="container">
+        <div class="sr-only" id="servicosTitle">Nossos Serviços de Higienização</div>
+
+        <div class="services-grid">
+          <!-- Card 1: Sofás -->
+          <article class="service-card reveal">
+            <div class="card-image">
+              <img src="assets/service-sofa.jpg" alt="Higienização profissional de sofá" loading="lazy" />
+              <span class="price-badge">A partir de <strong>R$ 180</strong></span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3>Sofás</h3>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/><path d="M2 11v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H6v-2a2 2 0 0 0-4 0Z"/><path d="M4 18v2"/><path d="M20 18v2"/></svg>
+                </span>
+              </div>
+              <p>Higienização profunda para sofás de 2, 3 lugares, retráteis e em L. Remoção de manchas, gordura corporal e ácaros.</p>
+              <button type="button" class="btn btn-platinum card-cta" data-quick-add="sofa-3l">
+                Incluir no Orçamento
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: Cadeiras -->
+          <article class="service-card reveal">
+            <div class="card-image">
+              <img src="assets/service-cadeiras.jpg" alt="Higienização de cadeiras estofadas de jantar" loading="lazy" />
+              <span class="price-badge">A partir de <strong>R$ 35</strong>/unid.</span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3>Cadeiras</h3>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"/><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3a2 2 0 0 0-4 0v1H7v-1a2 2 0 0 0-4 0Z"/><path d="M5 18v3"/><path d="M19 18v3"/></svg>
+                </span>
+              </div>
+              <p>Limpeza delicada para cadeiras de jantar, escritórios e recepções. Revitaliza cor e textura sem agredir o tecido.</p>
+              <button type="button" class="btn btn-platinum card-cta" data-quick-add="cadeira-kit6">
+                Incluir no Orçamento
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3: Colchões -->
+          <article class="service-card reveal">
+            <div class="card-image">
+              <img src="assets/service-colchao.jpg" alt="Sanitização e higienização de colchão" loading="lazy" />
+              <span class="price-badge">A partir de <strong>R$ 160</strong></span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3>Colchões</h3>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M2 12h20"/><path d="M6 7v5"/><path d="M12 7v5"/><path d="M18 7v5"/></svg>
+                </span>
+              </div>
+              <p>Tratamento antialérgico completo para colchões solteiro, casal, queen e king. Noites mais saudáveis e livres de ácaros.</p>
+              <button type="button" class="btn btn-platinum card-cta" data-quick-add="colchao-casal">
+                Incluir no Orçamento
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 4: Bancos de Automóveis -->
+          <article class="service-card reveal">
+            <div class="card-image">
+              <img src="assets/service-automotivo.jpg" alt="Higienização de bancos automotivos" loading="lazy" />
+              <span class="price-badge">A partir de <strong>R$ 220</strong></span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3>Bancos Automotivos</h3>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+                </span>
+              </div>
+              <p>Extração profunda para bancos de tecido e hidratação especial para couro. Remove odores, suor e devolve aspecto de carro novo.</p>
+              <button type="button" class="btn btn-platinum card-cta" data-quick-add="auto-sedan">
+                Incluir no Orçamento
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 5: Poltronas -->
+          <article class="service-card reveal">
+            <div class="card-image">
+              <img src="assets/service-poltrona.jpg" alt="Higienização de poltrona estofada" loading="lazy" />
+              <span class="price-badge">A partir de <strong>R$ 100</strong></span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3>Poltronas</h3>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6"/><path d="M4 11a2 2 0 0 1 4 0v2h8v-2a2 2 0 0 1 4 0v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5Z"/><path d="M6 18v3"/><path d="M18 18v3"/></svg>
+                </span>
+              </div>
+              <p>Cuidado especial para poltronas decorativas, de amamentação, reclináveis e puffs. Renovação suave de tecidos nobres.</p>
+              <button type="button" class="btn btn-platinum card-cta" data-quick-add="poltrona-decor">
+                Incluir no Orçamento
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 6: Camas -->
+          <article class="service-card reveal">
+            <div class="card-image">
+              <img src="assets/service-cama.jpg" alt="Higienização de cama box e cabeceira estofada" loading="lazy" />
+              <span class="price-badge">A partir de <strong>R$ 110</strong></span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3>Camas &amp; Cabeceiras</h3>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>
+                </span>
+              </div>
+              <p>Higienização de bases box, baús e cabeceiras estofadas em linho, suede ou veludo. Ambiente limpo do quarto inteiro.</p>
+              <button type="button" class="btn btn-platinum card-cta" data-quick-add="cama-cabeceira">
+                Incluir no Orçamento
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="services-footer-note">
+          <p>Todos os serviços incluem <strong>aspiração técnica</strong>, <strong>aplicação de sanitizante</strong> e <strong>extração de alta sucção</strong>.</p>
+          <a href="#orcamento" class="link-gold">Ver tabela completa de preços e simular desconto combo →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== LIGHT SPLIT SECTION: ABOUT & EXPERTISE ======================== -->
+    <section class="about-section" id="sobre">
+      <div class="container about-grid">
+        <!-- Left Column: About Us -->
+        <div class="about-col reveal">
+          <h2 class="section-title-light">Sobre Nós</h2>
+          <div class="about-image-wrap">
+            <img src="assets/about-team.jpg" alt="Técnico profissional da KING CLEAN realizando higienização em residência" loading="lazy" />
+          </div>
+          <div class="about-brand-strip">
+            <img src="assets/logo-king-clean.jpg" alt="Logomarca KING CLEAN Higienização Profissional" class="about-mini-logo" loading="lazy" />
+            <div>
+              <p class="about-copy">
+                A <strong>KING CLEAN</strong> oferece higienização profissional com tecnologia de extração profunda,
+                devolvendo conforto, beleza e saúde para residências, escritórios e automóveis.
+              </p>
+              <p class="script-tagline-dark">Excelência em cada detalhe.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Our Expertise (2x2 Grid mirroring reference) -->
+        <div class="expertise-col reveal">
+          <h2 class="section-title-light">Nossos Diferenciais</h2>
+
+          <div class="expertise-grid">
+            <div class="expertise-item">
+              <span class="expertise-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <div>
+                <h3>Extração Profunda</h3>
+                <p>Maquinário industrial de alta sucção que remove a sujeira invisível até a espuma interna.</p>
+              </div>
+            </div>
+
+            <div class="expertise-item">
+              <span class="expertise-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <h3>Saúde &amp; Biossegurança</h3>
+                <p>Fórmulas biodegradáveis, bactericidas e fungicidas — seguras para bebês, alérgicos e pets.</p>
+              </div>
+            </div>
+
+            <div class="expertise-item">
+              <span class="expertise-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
+              </span>
+              <div>
+                <h3>Secagem Acelerada</h3>
+                <p>Processo de umidade controlada que deixa seus estofados prontos para uso em poucas horas.</p>
+              </div>
+            </div>
+
+            <div class="expertise-item">
+              <span class="expertise-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <h3>Atendimento Agendado</h3>
+                <p>Equipe uniformizada e pontual que realiza todo o serviço na comodidade do seu endereço.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="expertise-stats">
+            <div class="stat-pill">
+              <strong class="counter" data-target="1500" data-prefix="+" data-decimals="0" data-format="pt-BR">+1.500</strong>
+              <span>Estofados renovados</span>
+            </div>
+            <div class="stat-pill">
+              <strong class="counter" data-target="99.9" data-suffix="%" data-decimals="1" data-format="pt-BR">99,9%</strong>
+              <span>Combate a ácaros</span>
+            </div>
+            <div class="stat-pill">
+              <strong class="counter" data-target="10" data-suffix="% OFF" data-decimals="0">10% OFF</strong>
+              <span>Combos acima de R$&nbsp;300</span>
+            </div>
+          </div>
+
+          <a href="#orcamento" class="btn btn-gold">Agendar Avaliação Gratuita</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== INTERACTIVE BUDGET & QUOTE CALCULATOR ======================== -->
+    <section class="budget-section" id="orcamento">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span>
+              Transparência Total
+            </p>
+            <h2 class="section-title-dark">Tabela de <span class="gold-text">Orçamentos</span></h2>
+          </div>
+          <p class="section-desc-dark">
+            Monte seu orçamento em segundos! Selecione os itens que deseja higienizar, adicione
+            extras se precisar e envie diretamente pelo WhatsApp. Combos acima de <strong>R$ 300</strong>
+            recebem <strong>10% de desconto automático</strong>.
+          </p>
+        </div>
+
+        <div class="budget-layout">
+          <!-- Left: Catalog & Controls -->
+          <div class="budget-catalog">
+            <div class="filter-bar" role="tablist" aria-label="Filtrar categoria de serviços">
+              <button type="button" class="filter-btn active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+              <button type="button" class="filter-btn" data-filter="sofas" role="tab" aria-selected="false">Sofás</button>
+              <button type="button" class="filter-btn" data-filter="cadeiras" role="tab" aria-selected="false">Cadeiras</button>
+              <button type="button" class="filter-btn" data-filter="colchoes" role="tab" aria-selected="false">Colchões</button>
+              <button type="button" class="filter-btn" data-filter="automotivo" role="tab" aria-selected="false">Automotivo</button>
+              <button type="button" class="filter-btn" data-filter="poltronas" role="tab" aria-selected="false">Poltronas</button>
+              <button type="button" class="filter-btn" data-filter="camas" role="tab" aria-selected="false">Camas</button>
+            </div>
+
+            <div class="catalog-list" id="catalogList">
+              <!-- Populated dynamically by script.js -->
+            </div>
+
+            <!-- Optional Add-ons -->
+            <div class="addons-box">
+              <h3 class="addons-title">Tratamentos Opcionais</h3>
+              <label class="addon-option">
+                <input type="checkbox" id="addonImpermeabilizacao" />
+                <span class="addon-check" aria-hidden="true"></span>
+                <span class="addon-info">
+                  <strong>Impermeabilização Protetora</strong>
+                  <small>Cria barreira contra líquidos e manchas no dia a dia (+60% sobre o valor dos itens).</small>
+                </span>
+                <span class="addon-price">+60%</span>
+              </label>
+
+              <label class="addon-option">
+                <input type="checkbox" id="addonOdorPet" />
+                <span class="addon-check" aria-hidden="true"></span>
+                <span class="addon-info">
+                  <strong>Neutralizador Enzimático (Odor Pet)</strong>
+                  <small>Ideal para remoção profunda de odores orgânicos e urina de animais.</small>
+                </span>
+                <span class="addon-price">+R$ 50</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Right: Live Summary & WhatsApp Checkout -->
+          <aside class="budget-summary" id="budgetSummary" aria-label="Resumo do orçamento">
+            <div class="summary-header">
+              <div>
+                <h3>Seu Orçamento</h3>
+                <p id="summarySubtitle">Selecione os itens ao lado</p>
+              </div>
+              <button type="button" class="btn-clear" id="clearQuote" title="Limpar orçamento">Limpar</button>
+            </div>
+
+            <div class="summary-items" id="summaryItems">
+              <div class="empty-state">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                <p>Nenhum item selecionado ainda.<br />Use os botões <strong>+</strong> para calcular na hora.</p>
+              </div>
+            </div>
+
+            <div class="combo-progress" id="comboProgress">
+              <div class="combo-progress-text" id="comboText">
+                Adicione <strong>R$ 300,00</strong> em 2+ itens para ganhar <strong>10% OFF</strong>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <div class="summary-totals">
+              <div class="total-row">
+                <span>Subtotal dos serviços</span>
+                <span id="subtotalValue">R$ 0,00</span>
+              </div>
+              <div class="total-row" id="addonRow" hidden>
+                <span>Tratamentos opcionais</span>
+                <span id="addonValue">R$ 0,00</span>
+              </div>
+              <div class="total-row discount-row" id="discountRow" hidden>
+                <span>Desconto Combo (10%)</span>
+                <span id="discountValue">- R$ 0,00</span>
+              </div>
+              <div class="total-row grand-total">
+                <span>Total Estimado</span>
+                <span id="grandTotalValue">R$ 0,00</span>
+              </div>
+            </div>
+
+            <form class="quote-form" id="quoteForm" novalidate>
+              <div class="form-group">
+                <label for="clientName">Seu nome</label>
+                <input type="text" id="clientName" name="clientName" placeholder="Ex.: Maria Silva" autocomplete="name" />
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="clientPhone">WhatsApp</label>
+                  <input type="tel" id="clientPhone" name="clientPhone" placeholder="(00) 00000-0000" autocomplete="tel" />
+                </div>
+                <div class="form-group">
+                  <label for="clientNeighborhood">Bairro / Cidade</label>
+                  <input type="text" id="clientNeighborhood" name="clientNeighborhood" placeholder="Ex.: Centro" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="clientNotes">Observações (opcional)</label>
+                <textarea id="clientNotes" name="clientNotes" rows="2" placeholder="Tipo de tecido, manchas específicas ou melhor horário..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-block btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.2c-.24.67-1.39 1.29-1.92 1.36-.49.07-1.12.1-1.8-.11-.42-.13-.95-.31-1.63-.6-2.86-1.24-4.73-4.13-4.87-4.32-.14-.19-1.16-1.55-1.16-2.95 0-1.4.73-2.09.99-2.38.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.81 1.97.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.12.59.17.29.75 1.23 1.61 1.99 1.11.99 2.04 1.29 2.33 1.44.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.36z"/></svg>
+                Enviar Orçamento pelo WhatsApp
+              </button>
+
+              <button type="button" class="btn btn-outline-gold btn-block" id="copyQuoteBtn">
+                Copiar Resumo do Orçamento
+              </button>
+            </form>
+
+            <p class="disclaimer">
+              * Valores estimativos de referência. O valor final pode variar conforme o tamanho exato,
+              tipo de tecido e nível de sujeira, sendo confirmado antes do início do serviço.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== FEATURED PROJECTS / WORK SHOWCASE ======================== -->
+    <section class="projects-section" id="trabalhos">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span>
+              Resultados Reais
+            </p>
+            <h2 class="section-title-dark">Trabalhos em Destaque</h2>
+          </div>
+          <p class="section-desc-dark">
+            Conheça alguns exemplos de pacotes completos executados pela nossa equipe em salas de estar,
+            suítes e veículos de passeio. Padrão premium em cada acabamento.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="card-image">
+              <img src="assets/project-residencial.jpg" alt="Sala de estar residencial higienizada pela KING CLEAN" loading="lazy" />
+              <span class="tag-pill">Residencial</span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3>Sala de Estar Completa</h3>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </span>
+              </div>
+              <p>Higienização de sofá retrátil em L + 2 poltronas decorativas + 6 cadeiras de jantar com neutralização de odores.</p>
+              <div class="project-meta">
+                <span>Pacote estimado (10% OFF)</span>
+                <strong class="gold-text">R$ 661,50</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="card-image">
+              <img src="assets/project-automotivo.jpg" alt="Interior de SUV higienizado pela KING CLEAN" loading="lazy" />
+              <span class="tag-pill">Automotivo</span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3>Detalhamento de SUV</h3>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+                </span>
+              </div>
+              <p>Limpeza técnica e hidratação completa de bancos em couro, portas e carpete, devolvendo toque macio e brilho acetinado.</p>
+              <div class="project-meta">
+                <span>Pacote estimado</span>
+                <strong class="gold-text">R$ 310,00</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="card-image">
+              <img src="assets/project-quarto.jpg" alt="Suíte master higienizada com colchão e cabeceira" loading="lazy" />
+              <span class="tag-pill">Quarto</span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3>Suíte Master Antialérgica</h3>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>
+                </span>
+              </div>
+              <p>Sanitização completa de colchão king size, base box e cabeceira estofada com produtos bactericidas de secagem rápida.</p>
+              <div class="project-meta">
+                <span>Pacote estimado (10% OFF)</span>
+                <strong class="gold-text">R$ 522,00</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CUSTOMER REVIEWS / TESTIMONIALS ======================== -->
+    <section class="reviews-section" id="avaliacoes" aria-labelledby="avaliacoesTitle">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <p class="eyebrow eyebrow-light">
+              <span class="eyebrow-line"></span>
+              Depoimentos de Clientes
+            </p>
+            <h2 class="section-title-light" id="avaliacoesTitle">Quem contrata, <span class="gold-text-dark">recomenda</span></h2>
+          </div>
+
+          <div class="reviews-summary-pill" aria-label="Nota média 5 de 5 estrelas">
+            <span class="reviews-score">5,0</span>
+            <div class="reviews-summary-meta">
+              <div class="review-stars" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+              </div>
+              <span>Avaliações positivas de clientes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-carousel-wrap reveal">
+          <div class="reviews-track" id="reviewsTrack" role="region" aria-label="Carrossel de avaliações de clientes">
+            <article class="review-card">
+              <div class="review-card-top">
+                <div class="review-stars" aria-label="5 de 5 estrelas">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                </div>
+                <span class="review-quote-mark" aria-hidden="true">“</span>
+              </div>
+              <p class="review-text">Meu sofá retrátil tinha manchas antigas de café e pelos dos meus cachorros. Ficou literalmente com cara de novo e com cheirinho suave. Equipe pontual e super cuidadosa!</p>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">CF</span>
+                <div class="review-author-info">
+                  <strong>Camila Ferreira</strong>
+                  <span>Sofá Retrátil • Tijuca</span>
+                </div>
+                <span class="review-verified" title="Cliente verificado">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Verificado
+                </span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card-top">
+                <div class="review-stars" aria-label="5 de 5 estrelas">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                </div>
+                <span class="review-quote-mark" aria-hidden="true">“</span>
+              </div>
+              <p class="review-text">Fiz a higienização e hidratação dos bancos em couro do meu SUV. O acabamento acetinado superou muito minha expectativa, parece que acabou de sair da concessionária.</p>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">RA</span>
+                <div class="review-author-info">
+                  <strong>Rafael Almeida</strong>
+                  <span>Bancos em Couro • Barra da Tijuca</span>
+                </div>
+                <span class="review-verified" title="Cliente verificado">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Verificado
+                </span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card-top">
+                <div class="review-stars" aria-label="5 de 5 estrelas">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                </div>
+                <span class="review-quote-mark" aria-hidden="true">“</span>
+              </div>
+              <p class="review-text">Contratei para higienizar o colchão e a cabeceira por conta da rinite do meu filho. Secou bem rápido e fez diferença já na primeira noite. Recomendo de olhos fechados!</p>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">JM</span>
+                <div class="review-author-info">
+                  <strong>Juliana Mendes</strong>
+                  <span>Colchão Queen • Botafogo</span>
+                </div>
+                <span class="review-verified" title="Cliente verificado">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Verificado
+                </span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card-top">
+                <div class="review-stars" aria-label="5 de 5 estrelas">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                </div>
+                <span class="review-quote-mark" aria-hidden="true">“</span>
+              </div>
+              <p class="review-text">As 6 cadeiras de linho da sala de jantar estavam bem marcadas pelo uso diário. A equipe da King Clean deixou todas impecáveis, limpas e renovadas em poucas horas.</p>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">MS</span>
+                <div class="review-author-info">
+                  <strong>Marcelo Souza</strong>
+                  <span>Cadeiras de Jantar • Méier</span>
+                </div>
+                <span class="review-verified" title="Cliente verificado">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Verificado
+                </span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card-top">
+                <div class="review-stars" aria-label="5 de 5 estrelas">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                </div>
+                <span class="review-quote-mark" aria-hidden="true">“</span>
+              </div>
+              <p class="review-text">Atendimento excelente desde o orçamento online até o pós-serviço. O combo deu 10% de desconto automático e o resultado no meu sofá em L e na poltrona ficou perfeito.</p>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">FC</span>
+                <div class="review-author-info">
+                  <strong>Fernanda Costa</strong>
+                  <span>Sofá em L + Poltrona • Icaraí</span>
+                </div>
+                <span class="review-verified" title="Cliente verificado">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Verificado
+                </span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card-top">
+                <div class="review-stars" aria-label="5 de 5 estrelas">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/></svg>
+                </div>
+                <span class="review-quote-mark" aria-hidden="true">“</span>
+              </div>
+              <p class="review-text">Pontualidade, educação e equipamentos de primeira. Tiraram manchas que eu achava que não iam sair nunca da cama box e do sofá da sala. Virei cliente fiel!</p>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">BO</span>
+                <div class="review-author-info">
+                  <strong>Bruno Oliveira</strong>
+                  <span>Sofá + Cama Box • Copacabana</span>
+                </div>
+                <span class="review-verified" title="Cliente verificado">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Verificado
+                </span>
+              </div>
+            </article>
+          </div>
+
+          <div class="reviews-carousel-controls" id="reviewsControls" aria-label="Controles do carrossel de avaliações">
+            <button type="button" class="carousel-btn" id="reviewsPrev" aria-label="Avaliação anterior">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <div class="carousel-dots" id="reviewsDots" role="tablist" aria-label="Selecionar avaliação"></div>
+            <button type="button" class="carousel-btn" id="reviewsNext" aria-label="Próxima avaliação">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CTA BANNER ======================== -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner reveal">
+        <div>
+          <h2>Pronto para renovar seus estofados?</h2>
+          <p>Envie uma foto pelo WhatsApp e receba confirmação do seu orçamento em minutos.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="#orcamento" class="btn btn-gold btn-lg">Montar Orçamento Online</a>
+          <a href="https://wa.me/5521999047567?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20o%20suporte%20da%20KING%20CLEAN." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.2c-.24.67-1.39 1.29-1.92 1.36-.49.07-1.12.1-1.8-.11-.42-.13-.95-.31-1.63-.6-2.86-1.24-4.73-4.13-4.87-4.32-.14-.19-1.16-1.55-1.16-2.95 0-1.4.73-2.09.99-2.38.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.81 1.97.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.12.59.17.29.75 1.23 1.61 1.99 1.11.99 2.04 1.29 2.33 1.44.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.36z"/></svg>
+            Suporte no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-king-clean.jpg" alt="KING CLEAN Higienização Profissional" class="footer-logo-img" loading="lazy" />
+        <p class="footer-tagline">Excelência em cada detalhe.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Higienização de Sofás</a></li>
+          <li><a href="#servicos">Cadeiras Estofadas</a></li>
+          <li><a href="#servicos">Colchões Antialérgicos</a></li>
+          <li><a href="#servicos">Bancos de Automóveis</a></li>
+          <li><a href="#servicos">Poltronas &amp; Puffs</a></li>
+          <li><a href="#servicos">Camas Box &amp; Cabeceiras</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#orcamento">Tabela de Orçamentos</a></li>
+          <li><a href="#trabalhos">Trabalhos em Destaque</a></li>
+          <li><a href="#avaliacoes">Avaliações de Clientes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Atendimento</h4>
+        <ul class="footer-contact">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Seg. a Sáb. • 08h às 19h
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Atendimento em domicílio
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="https://wa.me/5521999047567?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20o%20suporte%20da%20KING%20CLEAN." target="_blank" rel="noopener noreferrer" id="footerPhoneLink">WhatsApp: (21) 99904-7567</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="currentYear">2026</span> <strong>KING CLEAN</strong> — Higienização Profissional. Todos os direitos reservados.</p>
+        <p class="footer-small">Sofás • Cadeiras • Colchões • Bancos Automotivos • Poltronas • Camas</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Budget Bar -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar" hidden>
+    <div>
+      <span class="sticky-count" id="stickyCount">0 itens</span>
+      <strong class="sticky-total" id="stickyTotal">R$ 0,00</strong>
+    </div>
+    <a href="#budgetSummary" class="btn btn-gold btn-sm">Ver Orçamento</a>
+  </div>
+
+  <!-- Floating WhatsApp Support Button -->
+  <a
+    href="https://wa.me/5521999047567?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20o%20suporte%20da%20KING%20CLEAN."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-fab"
+    id="whatsappFab"
+    aria-label="Falar com o suporte da KING CLEAN no WhatsApp (21) 99904-7567"
+    title="Suporte no WhatsApp • (21) 99904-7567"
+  >
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.2c-.24.67-1.39 1.29-1.92 1.36-.49.07-1.12.1-1.8-.11-.42-.13-.95-.31-1.63-.6-2.86-1.24-4.73-4.13-4.87-4.32-.14-.19-1.16-1.55-1.16-2.95 0-1.4.73-2.09.99-2.38.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.81 1.97.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.12.59.17.29.75 1.23 1.61 1.99 1.11.99 2.04 1.29 2.33 1.44.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.36z"/></svg>
+  </a>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
